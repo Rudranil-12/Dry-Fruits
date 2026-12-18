@@ -266,6 +266,20 @@ html.js-r [data-r].r-in{opacity:1;translate:0 0;scale:1}
 @keyframes bob{50%{transform:translateY(-8px) rotate(2deg)}}
 .mark svg{width:auto;height:100%}
 .wv{animation:wv 2s linear infinite}@keyframes wv{to{transform:translateX(-100px)}}
+
+@media(max-width:900px){.hero,.gift,.trust{grid-template-columns:minmax(0,1fr)}.hero>*,.gift>*,.trust>*{min-width:0}}
+/* phone-width fix: stop the marquee/3D canvases from widening the page */
+html{overflow-x:hidden;max-width:100%}
+body{max-width:100vw;position:relative}
+main,footer,.sec,.news{max-width:100%}
+.ann{max-width:100%;width:100%;contain:paint;overflow:hidden}
+@media(max-width:760px){
+  .ann span{display:inline-block;width:max-content;will-change:transform}
+  .hero{overflow:hidden;max-width:100%}
+  .hero-vis{max-width:100%}
+  h1{font-size:clamp(44px,13vw,60px)}
+  .top{bottom:98px;left:12px;width:40px;height:40px;opacity:.92}
+}
 </style>
 </head>
 <body class="loading">
